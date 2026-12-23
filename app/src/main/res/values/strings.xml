@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Zoey in Car</string>
+    <string name="passenger_dialog_title">Konfirmasi Keselamatan Penumpang</string>
+    <string name="passenger_dialog_cta">Saya adalah penumpang (bukan pengemudi)</string>
+</resources>
